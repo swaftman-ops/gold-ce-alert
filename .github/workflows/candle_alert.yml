@@ -3,6 +3,8 @@ name: Candle Pattern Alert
 on:
   schedule:
     - cron: "1,16,31,46 * * * 1-5"
+  repository_dispatch:
+    types: [tick]
   workflow_dispatch:
 
 permissions:
